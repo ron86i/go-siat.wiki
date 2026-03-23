@@ -17,16 +17,16 @@ Queremos dar soporte a la inmensa mayoría de negocios en Bolivia que facturan s
 - [ ] Desarrollar la generación precisa de Hash y Código de Control.
 - [ ] Validar la recepción tanto unitaria como masiva para esta modalidad.
 
-### ⚖️ v0.5.0: Cumplimiento Contable Total (Documentos de Ajuste)
+### 🚀 v0.5.0: Expansión Multisectorial (Electrónica General)
+Aquí desbloquearemos más de 30 sectores comerciales. ¡Lo mejor es que reutilizaremos el potente motor de Firma Digital (`XMLDSig`) que ya vive en el núcleo de nuestro SDK!
+- [ ] Conectarnos con el `ServicioFacturacionElectronica`.
+- [ ] Crear *Builders* para: Hoteles, Hospitales, Exportación, Seguros, Alquileres, Colegios, Zona Franca, ¡y muchos más!
+
+### ⚖️ v0.6.0: Cumplimiento Contable Total (Documentos de Ajuste)
 Esta fase es vital para poder integrarnos orgánicamente con cualquier ERP o sistema contable. Nos permitirá manejar devoluciones, descuentos y correcciones sin fricciones.
 - [ ] Conectarnos con el `ServicioFacturacionDocumentoAjuste`.
 - [ ] Implementar *Builders* para Notas de Crédito y Débito.
 - [ ] Implementar *Builders* para Notas de Conciliación.
-
-### 🚀 v0.6.0: Expansión Multisectorial (Electrónica General)
-Aquí desbloquearemos más de 30 sectores comerciales. ¡Lo mejor es que reutilizaremos el potente motor de Firma Digital (`XMLDSig`) que ya vive en el núcleo de nuestro SDK!
-- [ ] Conectarnos con el `ServicioFacturacionElectronica`.
-- [ ] Crear *Builders* para: Hoteles, Hospitales, Exportación, Seguros, Alquileres, Colegios, Zona Franca, ¡y muchos más!
 
 ### 🏢 v0.7.0: Nivel Enterprise (Sectores Especiales)
 Daremos soporte oficial a las grandes corporaciones que requieren WSDLs dedicados y muy específicos para su operación.
