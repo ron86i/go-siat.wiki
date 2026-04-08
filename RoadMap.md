@@ -25,9 +25,9 @@ Nuestra meta en esta fase es la limpieza y la excelencia técnica.
 
 ### ⚖️ v0.7.0: Cumplimiento Contable Total (Documentos de Ajuste)
 Esta fase es vital para poder integrarnos orgánicamente con cualquier ERP o sistema contable. Nos permitirá manejar devoluciones, descuentos y correcciones sin fricciones.
-- [ ] Conectarnos con el `ServicioFacturacionDocumentoAjuste`.
-- [ ] Implementar *Builders* para Notas de Crédito y Débito.
-- [ ] Implementar *Builders* para Notas de Conciliación.
+- [x] Conectarnos con el `ServicioFacturacionDocumentoAjuste`.
+- [x] Implementar *Builders* para Notas de Crédito y Débito.
+- [x] Implementar *Builders* para Notas de Conciliación.
 
 ### 🏢 v0.8.0: Nivel Enterprise (Servicios Específicos)
 Daremos soporte oficial a las grandes corporaciones que requieren WSDLs dedicados y muy específicos para su operación a gran escala.
